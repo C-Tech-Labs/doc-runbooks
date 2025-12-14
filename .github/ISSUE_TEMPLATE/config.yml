@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: mailto:security@c-tech-labs.example
+    about: Please use the security email for vulnerability disclosures.

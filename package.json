@@ -1,0 +1,12 @@
+{
+  "name": "doc-runbooks",
+  "version": "0.1.0",
+  "description": "Operational runbooks and tooling for C-Tech-Labs.",
+  "license": "MIT",
+  "scripts": {
+    "lint:md": "markdownlint '**/*.md' --ignore node_modules"
+  },
+  "devDependencies": {
+    "markdownlint-cli": "^0.39.0"
+  }
+}
